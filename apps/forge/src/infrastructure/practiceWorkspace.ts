@@ -9,6 +9,8 @@ import { isRefusal, readJson } from "./atlassianResponse";
 type Identity = ReturnType<typeof api.asApp> | ReturnType<typeof api.asUser>;
 
 const PREFERRED_ISSUE_TYPES = ["Task", "Story"];
+/** Product Discovery is missing on purpose. Its issues show no app panels, so nobody would see the check. */
+const PROJECT_TYPES = ["software", "business", "service_desk"];
 const JSON_HEADERS = { Accept: "application/json", "Content-Type": "application/json" };
 
 export function createPracticeWorkspace(): PracticeWorkspacePort {
@@ -17,10 +19,12 @@ export function createPracticeWorkspace(): PracticeWorkspacePort {
       const answer = await readJson(
         api
           .asUser()
-          .requestJira(route`/rest/api/3/project/search?action=create&orderBy=name&maxResults=100`),
+          .requestJira(
+            route`/rest/api/3/project/search?action=create&typeKey=software,business,service_desk&orderBy=name&maxResults=100`,
+          ),
         "list your Jira projects",
       );
-      return readTargets(asObject(answer).values);
+      return readTargets(softwareFirst(asList(asObject(answer).values)));
     },
 
     listSpaces: async () => {
@@ -120,6 +124,13 @@ async function findIssueType(projectId: string): Promise<string> {
     throw new InvalidInputError("You cannot create issues in that project. Choose another one.");
   }
   return asText(type.id);
+}
+
+/** The list opens with its first entry, so that should be a project with code. */
+function softwareFirst(projects: readonly unknown[]): unknown[] {
+  const rank = (project: unknown): number =>
+    PROJECT_TYPES.indexOf(String(asObject(project).projectTypeKey));
+  return [...projects].sort((one, other) => rank(one) - rank(other));
 }
 
 function readTargets(values: unknown): PracticeTarget[] {

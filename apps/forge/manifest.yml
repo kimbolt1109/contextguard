@@ -1,5 +1,5 @@
 app:
-  id: ari:cloud:ecosystem::app/register-via-forge-cli
+  id: ari:cloud:ecosystem::app/cc54ca17-4713-4c84-a5d1-315ccddb8289
   description: Checks the code changes on a Jira issue against the architecture decisions your team keeps in Confluence.
   runtime:
     name: nodejs24.x
@@ -47,7 +47,6 @@ modules:
       description: Shows the rules ContextGuard reads from an architecture decision.
       icon: resource:screens;icon.svg
       resource: screens
-      viewportSize: medium
       resolver:
         function: resolver
   rovo:agent:

@@ -362,6 +362,24 @@ describe("practice data on a real site", () => {
     ]);
   });
 
+  it("offers software projects first, and only the kinds of projects that show the panel", async () => {
+    answerWith({
+      "/rest/api/3/project/search": json({
+        values: [
+          { id: "1", key: "LEGAL", name: "Legal desk", projectTypeKey: "service_desk" },
+          { id: "2", key: "ADS", name: "Marketing", projectTypeKey: "business" },
+          { id: "3", key: "SHOP", name: "Shop", projectTypeKey: "software" },
+          { id: "4", key: "WEB", name: "Website", projectTypeKey: "software" },
+        ],
+      }),
+    });
+
+    const projects = await ports.practiceWorkspace.listProjects();
+
+    expect(projects.map(({ key }) => key)).toEqual(["SHOP", "WEB", "ADS", "LEGAL"]);
+    expect(atlassian.requests.at(-1)?.path).toContain("typeKey=software,business,service_desk");
+  });
+
   it("repeats what Confluence said when it refuses a page", async () => {
     answerWith({
       "/wiki/api/v2/pages": json({ errors: [{ title: "A page with this title exists" }] }, 400),

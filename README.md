@@ -9,6 +9,9 @@ It is an Atlassian Forge app, made for
 [Codegeist 2026](https://codegeist2026.devpost.com) in the category Apps for Software Teams, with
 the bonus Best Agents.
 
+[Watch the demo (2 minutes)](https://youtu.be/4vOYsaPMspQ) or
+[install it on your site](https://developer.atlassian.com/console/install/cc54ca17-4713-4c84-a5d1-315ccddb8289?signature=AYABeFxMXuRLTCKiwhJ91DfXmvAAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucB2YKVmKwjG%2BFGpQxjcz6mVgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDAzeP9pzST5r7mm%2FRgIBEIA7l1WgmN%2FoOgtV%2BLOYt7aAVippcrcRPO23rYMQddyI3fOLi%2Fv4dQZAaVi0wSVHiytxOzhfcAUDwUMahXYAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgH1iZg5t7qtk7ILwF3nZCz2AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMa9RduWvOxY%2BKJEifAgEQgDviaZhYicx2TXfI6%2FY%2FObM9a6QqW4NGK6RzOcU704nXwiIIlWRSwIgcA%2F444iMbDBi4L5%2FXfM3wDfuSbAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAbZ8zGERrBG8fAELUwd1s0EAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0OsxFSI4IL2qEzjUCARCAOwsqHNO81HLAJU9kCCXoTiIWyLj56PybTj5%2FhP9v77nVg2jHtmpAcUsCHDYlCh%2FygKOVUiwdYtMOu4tiAgAAAAAMAAAQAAAAAAAAAAAAAAAAACI%2Fx9qy35QgzcBd39EJMW3%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADI14gsSQzEqf058Lk1A6y0eawAaefHSg284CxOPDNjiYw8bnWNyyiEj7cXZBtCwkmh%2FLTZt84pGcyffn9qmUFUcTEU%3D&product=jira&product=confluence).
+
 ## Why
 
 Teams write architecture decision records (ADRs) so that a choice is made once. After that it is up
@@ -22,8 +25,9 @@ gets the same answer. The agent explains that answer.
 
 ## Try it
 
-1. Install the app on a site with Jira. Tick Confluence during the installation, because that is
-   where the decisions live.
+1. [Install the app](https://developer.atlassian.com/console/install/cc54ca17-4713-4c84-a5d1-315ccddb8289?signature=AYABeFxMXuRLTCKiwhJ91DfXmvAAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucB2YKVmKwjG%2BFGpQxjcz6mVgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDAzeP9pzST5r7mm%2FRgIBEIA7l1WgmN%2FoOgtV%2BLOYt7aAVippcrcRPO23rYMQddyI3fOLi%2Fv4dQZAaVi0wSVHiytxOzhfcAUDwUMahXYAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgH1iZg5t7qtk7ILwF3nZCz2AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMa9RduWvOxY%2BKJEifAgEQgDviaZhYicx2TXfI6%2FY%2FObM9a6QqW4NGK6RzOcU704nXwiIIlWRSwIgcA%2F444iMbDBi4L5%2FXfM3wDfuSbAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAbZ8zGERrBG8fAELUwd1s0EAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0OsxFSI4IL2qEzjUCARCAOwsqHNO81HLAJU9kCCXoTiIWyLj56PybTj5%2FhP9v77nVg2jHtmpAcUsCHDYlCh%2FygKOVUiwdYtMOu4tiAgAAAAAMAAAQAAAAAAAAAAAAAAAAACI%2Fx9qy35QgzcBd39EJMW3%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADI14gsSQzEqf058Lk1A6y0eawAaefHSg284CxOPDNjiYw8bnWNyyiEj7cXZBtCwkmh%2FLTZt84pGcyffn9qmUFUcTEU%3D&product=jira&product=confluence)
+   on a site with Jira. Tick Confluence during the installation, because that is where the decisions
+   live.
 2. In Jira, open ContextGuard under **Apps**. Under "Practice data", choose a Jira project and a
    Confluence space. The app adds four example decisions and three example issues, each marked
    [Practice].
@@ -40,7 +44,9 @@ gets the same answer. The agent explains that answer.
 5. Choose **Accept with a reason** on a finding. The reason goes on the issue as a comment that
    names you, and the result follows. **Undo** takes it back.
 6. Open Rovo, choose the ContextGuard agent and ask "What do I change so that this issue passes?"
-7. **Remove practice data** deletes the pages and issues the app created, and nothing else.
+7. On an issue, choose ContextGuard as the **Assignee**. It starts to work on its own. Open its entry
+   under "Agent sessions" to read what has to change.
+8. **Remove practice data** deletes the pages and issues the app created, and nothing else.
 
 ## Write a decision it can check
 
@@ -94,8 +100,14 @@ ContextGuard finds the changes in the issue itself:
 The inputs of an action are written by a language model, so they never decide who is asking. The
 account comes from Atlassian. Accepting a finding needs permission to comment on the issue.
 
-MCP tools are off until a site admin switches them on in Atlassian Administration, under Connected
-apps.
+MCP tools are off until a site admin switches them on. In Atlassian Administration, open the site,
+then **Connected apps** and **View app details** for ContextGuard. Under "Tools", choose **Enable
+tools**. Then connect your agent. In Claude Code:
+
+```sh
+claude mcp add --transport http contextguard https://mcp.atlassian.com/forge/cc54ca17-4713-4c84-a5d1-315ccddb8289
+claude mcp login contextguard
+```
 
 ## Permissions and data
 

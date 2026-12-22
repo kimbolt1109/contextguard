@@ -8,14 +8,8 @@
   --font-page-title: var(--ds-font-heading-large, normal 653 1.5rem/1.75rem var(--stack));
   --font-title: var(--ds-font-heading-small, normal 653 1rem/1.25rem var(--stack));
   --font-subtitle: var(--ds-font-heading-xsmall, normal 653 0.875rem/1.25rem var(--stack));
-  --font-code: var(
-    --ds-font-family-code,
-    "Atlassian Mono",
-    ui-monospace,
-    Menlo,
-    Consolas,
-    monospace
-  );
+  /* Not the token: it ends in plain monospace, which is a bitmap font on some systems. */
+  --font-code: "Atlassian Mono", ui-monospace, Menlo, Consolas, monospace;
   --text: var(--ds-text, #292a2e);
   --text-subtle: var(--ds-text-subtle, #505258);
   --link: var(--ds-link, #1868db);
@@ -387,8 +381,8 @@ details[open] > summary {
   grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr);
   gap: 32px 48px;
   align-items: start;
-  max-width: 1100px;
-  padding: 8px 0 32px;
+  max-width: 1164px;
+  padding: 24px 32px 32px;
 }
 
 .home__header {
@@ -425,6 +419,7 @@ details[open] > summary {
 @media (max-width: 760px) {
   .home {
     grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
   }
 
   .home__side {
