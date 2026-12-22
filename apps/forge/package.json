@@ -1,0 +1,18 @@
+{
+  "name": "@contextguard/forge",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@contextguard/core": "workspace:*",
+    "@forge/api": "^8.5.1",
+    "@forge/kvs": "^2.1.3",
+    "@forge/resolver": "^2.0.2",
+    "yaml": "^2.9.1"
+  },
+  "scripts": {
+    "dev": "tsx watch src/local.ts",
+    "build": "vite build",
+    "test": "vitest run",
+    "lint": "eslint . && tsc --noEmit"
+  }
+}

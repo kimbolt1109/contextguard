@@ -1,0 +1,25 @@
+# environment
+.env
+
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# test output
+coverage/
+.env.*
+!.env.example
+*keypair*
+*.key
+*.pem
+
+# generated reports
+reports/
+
+# native / rust artifacts
+target/
+native/build/
+*.so
